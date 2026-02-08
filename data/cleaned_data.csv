@@ -1,0 +1,6 @@
+student_id,name,age,gender,city,department,marks
+101,Ravi,20.0,Male,Hyderabad,CSE,85.0
+102,Anita,21.5,Female,Bangalore,IT,78.0
+103,Kiran,22.0,Male,Unknown,ECE,90.0
+104,Sneha,21.0,Female,Chennai,CSE,85.25
+105,Arjun,23.0,Male,Hyderabad,ME,88.0

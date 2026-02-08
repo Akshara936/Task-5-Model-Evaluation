@@ -1,0 +1,2 @@
+Mean Squared Error (MSE): 82.12890625
+Root Mean Squared Error (RMSE): 9.0625
